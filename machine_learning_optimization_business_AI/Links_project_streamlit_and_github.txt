@@ -1,0 +1,3 @@
+Github Link: https://github.com/KevJoss/Machine-learning-course-Yachay/tree/main/machine_learning_optimization_business_AI
+
+Deployed Streamlit link: https://ai-business-optimization.streamlit.app
